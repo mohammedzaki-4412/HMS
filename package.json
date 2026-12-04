@@ -1,0 +1,17 @@
+{
+  "name": "mock-hms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock Hospital Management System (HMS) for DischargeBridge integration",
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c blue,teal \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "seed": "npm --prefix server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
